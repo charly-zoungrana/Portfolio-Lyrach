@@ -3,460 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Charly Zoungrana — final-year Software Engineering and Distributed Computer Systems student, full-stack developer. Portfolio, projects, CV, and certificates.">
+    <title>Charly Zoungrana | Software Engineering Portfolio</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://cdn.jsdelivr.net/npm/vis-timeline@7.7.3/styles/vis-timeline-graph2d.min.css" rel="stylesheet" />
-    <script src="https://cdn.jsdelivr.net/npm/vis-timeline@7.7.3/standalone/umd/vis-timeline-graph2d.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/vis-timeline@7.7.3/styles/vis-timeline-graph2d.min.css" rel="stylesheet">
     <link rel="stylesheet" href="CSS/style.css">
-    <title>Portfolio professionnel</title>
     <style>@import url('https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap');</style>
 </head>
 <body>
     <header>
-        <!--Navbar start-->
-        <nav class="navbar navbar-expand-lg bg-white fixed-top ">
-        <div class="container-fluid">
-            <a class="navbar-brand ms-3" href="#"><img src="assets/img/img_lyrach.jpg" class="profile-img" alt="profile-img"></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav d-flex justify-content-center w-100">
-                <li class="nav-item">
-                <a class="nav-link" aria-current="page" href="#accueil"><h6>Accueil</h6></a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#a-propos"><h6>A propos</h6></a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#competences"><h6>Compétences</h6></a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#projets"><h6>Projets</h6></a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link"  href="#certificats"><h6>Certifications</h6></a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#parcours" ><h6>Parcours</h6></a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#contact"><h6>Contact</h6></a>
-                </li>
-            </ul>
-            <div >
-                <a id="bg-toggler" data-bs-toggle="tooltip" 
-                title="Changer le thème" role="button">
-                    <i id="icon" class="fas fa-sun" ></i>
-                </a>
+        <nav class="navbar navbar-expand-lg bg-white fixed-top">
+            <div class="container-fluid">
+                <a class="navbar-brand ms-3" href="#accueil" aria-label="Charly Zoungrana home"><img src="assets/img/charly-zoungrana.jpg" class="profile-img" alt="Charly Zoungrana"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav d-flex justify-content-center w-100">
+                        <li class="nav-item"><a class="nav-link" href="#accueil"><h6>Home</h6></a></li>
+                        <li class="nav-item"><a class="nav-link" href="#a-propos"><h6>About</h6></a></li>
+                        <li class="nav-item"><a class="nav-link" href="#competences"><h6>Skills</h6></a></li>
+                        <li class="nav-item"><a class="nav-link" href="#projets"><h6>Projects</h6></a></li>
+                        <li class="nav-item"><a class="nav-link" href="#certificats"><h6>Certificates</h6></a></li>
+                        <li class="nav-item"><a class="nav-link" href="#parcours"><h6>Education</h6></a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact"><h6>Contact</h6></a></li>
+                    </ul>
+                    <a id="bg-toggler" class="me-3" data-bs-toggle="tooltip" title="Toggle theme" role="button" aria-label="Toggle theme"><i id="icon" class="fas fa-sun"></i></a>
+                </div>
             </div>
-            </div>
-        </div>
-    </nav>
+        </nav>
     </header>
     <main class="bg-light m-0 me-0">
-        <section id="accueil" class="py-5 animate-on-scroll slide-bottom" >
-            <h1 class="fw-bold text-center display-6 py-5">Bienvenue sur mon Portfolio</h1>
-            <p class="text-center display-6 text-info">Software Engineering & Distributed Computer Systems Student</p>
-            <div class="d-flex justify-content-center mt-5 py-5">
-                <a href="#contact" class="btn btn-outline-info p-3 text-center">Me contacter</a>
+        <section id="accueil" class="py-5 animate-on-scroll slide-bottom">
+            <h1 class="fw-bold text-center display-6 py-5">Hello, I’m Charly Zoungrana</h1>
+            <p class="text-center display-6 text-info">Software Engineering &amp; Distributed Computer Systems Student</p>
+            <p class="text-center fs-5">Full-Stack Developer · Java · Spring Boot · Angular</p>
+            <div class="d-flex justify-content-center flex-wrap gap-3 mt-5 py-4">
+                <a href="#projets" class="btn btn-outline-info p-3">Explore my projects</a>
+                <a href="assets/fichier/Charly_Zoungrana_CV_EN.pdf" class="btn btn-primary p-3" target="_blank" rel="noopener">View my CV</a>
+                <a href="assets/fichier/Charly_Zoungrana_CV_EN.pdf" class="btn btn-outline-primary p-3" download>Download my CV</a>
+            </div>
+            <div class="container d-flex justify-content-center mb-5">
+                <a class="card text-decoration-none text-center p-3 shadow-sm" href="https://www.linkedin.com/jobs/view/internship-full-stack-developer-angular-spring-boot-node-js-application-security-m-f-at-idemia-public-security-4499281830/" target="_blank" rel="noopener" style="max-width:560px">
+                    <span class="text-info small fw-bold">CAREER OPPORTUNITY I’M TARGETING ↗</span>
+                    <strong class="mt-1">Full-Stack Developer &amp; Application Security Intern</strong>
+                    <span>IDEMIA Public Security · Casablanca, Morocco</span>
+                </a>
             </div>
         </section>
         <section id="a-propos" class="mt-5 py-5 animate-on-scroll slide-left">
-            <h1 class="fw-bold text-center display-6 py-5">À Propos</h1>
+            <h1 class="fw-bold text-center display-6 py-5">About Me</h1>
             <div class="container">
-                <p >👋 Bonjour ! Je suis ZOUNGRANA Charly, étudiant en Génie du Logiciel et des Systèmes Informatiques Distribués.</p>
-                <p>💻 Curieux et passionné par la technologie, je me forme aux fondamentaux du développement web et logiciel pour bâtir des solutions numériques performantes.</p>
-                <a href="assets/fichier/CV_CHARLY_ZOUNGRANA.pdf" class="btn btn-primary mt-4 mb-5" download>
-                      <i class="fas fa-file-pdf"></i>Télécharger mon CV
-                 </a>
+                <p>👋 I’m Charly Zoungrana, a final-year engineering student in Software Engineering and Distributed Computer Systems at ENSET Mohammedia, Morocco.</p>
+                <p>💻 I build full-stack applications with Java, Spring Boot, and Angular. My academic work has introduced me to microservices architecture, CQRS, event sourcing, DevOps practices, and integrating AI into web applications.</p>
+                <p>During my internship at <strong>Data 24</strong> in Casablanca, I contributed to a production accounting automation feature. It uses OCR to extract invoice data and AI to suggest accounting entries for accountants to review and validate.</p>
+                <p>🤝 Alongside my studies, I served as Communications Officer for the ENSET Mohammedia International Students’ Club and Deputy Secretary General of the Association of Burkinabe Students and Interns in Morocco (AEBM), Mohammedia chapter. I also helped organize the African Youth Entrepreneurship Days (JEJA), developing my communication, teamwork, and event coordination skills.</p>
+                <p>Outside software engineering, I enjoy reading, public speaking, and music. I’m currently seeking a six-month final-year internship (PFE) starting in February 2027.</p>
             </div>
         </section>
         <section id="competences" class="mt-5 py-5 animate-on-scroll slide-bottom">
-            <h1 class="fw-bold text-center display-6 py-5 mb-3">Compétences</h1>
+            <h1 class="fw-bold text-center display-6 py-5 mb-3">Skills</h1>
             <div class="container">
-                <h5 class="mb-5">Développement Web</h5>
-                <div class="row  g-2 mb-5">
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <div class="card" >
-                        <div class="card-body">
-                            <h3 class="py-4 text-center">
-                                <i class="fab fa-html5 text-danger"></i>
-                                HTML5
-                            </h3>
-                        </div>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <div class="card">
-                        <div class="card-body">
-                            <h3 class="py-4 text-center">
-                                <i class="fab fa-css3 text-primary"></i>
-                                CSS3
-                            </h3>
-                        </div>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <div class="card">
-                        <div class="card-body">
-                            <h3 class="text-center">
-                                <i class="fab fa-js text-warning"></i>
-                                JavaScript
-                            </h3>
-                            <h3 class="text-center py-1">
-                                <i class="fab fa-react text-primary"></i>
-                                React
-                            </h3>
-                        </div>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <div class="card">
-                        <div class="card-body">
-                            <h3 class="py-4 text-center">
-                                <i class="fab fa-bootstrap text-purple"></i>
-                                Bootstrap
-                            </h3>
-                        </div>
-                        </div>
-                    </div>
-                </div>
-                <h5 class="mb-5">Langage de programmation</h5>
-                <div class="row  g-2 mb-5">
-                    <div class="col-12 col-md-4">
-                        <div class="card" >
-                        <div class="card-body">
-                            <h3 class="py-4 text-center">
-                                <i>
-                                    <img src="assets/img/icons8-python.svg" alt="python-icon">
-                                </i>
-                                Python
-                            </h3>
-                        </div>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-4">
-                        <div class="card">
-                        <div class="card-body">
-                            <h3 class="py-4 text-center">
-                                <i >
-                                    <img src="assets/img/C-icon.svg" alt="icon-C">
-                                </i>
-                                C
-                            </h3>
-                        </div>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-4">
-                        <div class="card">
-                        <div class="card-body">
-                            <h3 class="py-4 text-center">
-                                <i>
-                                    <img src="assets/img/java-icon.svg" alt="icone-java">
-                                </i>
-                                Java
-                            </h3>
-                        </div>
-                        </div>
-                    </div>
-            </div>
-        </section>
-        <section id="certificats" class="mt-5 py-5  animate-on-scroll slide-up">
-            <h1 class="fw-bold text-center display-6 py-5 mb-3">Certifications</h1>
-            <div class="container">
+                <h5 class="mb-4">Backend &amp; APIs</h5>
                 <div class="row g-2 mb-5">
-                    <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-                        <div class="card p-3" style="width: 18rem;">
-                            <div class="d-flex justify-content-center py-5">
-                                <img src="assets/img/cisco-img.png" class="card-img-top cisco-img" alt="cisco-img">
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title text-center">Introduction To Networks</h5>
-                                <p class="card-text text-center">Cisco Networking Academy</p>
-                                <p class="card-text text-center">Mars 2025</p>
-                                <img src="assets/img/ccna-introduction-to-networks.png" class="card-img-top mb-3" alt="ccna">
-                                <div class="d-flex justify-content-center">
-                                    <a href="assets/certificats/CCNA.pdf" class="btn btn-primary" target="_blank">
-                                    <i class="fas fa-file-pdf"></i>
-                                    Voir le certificat
-                                </a>
-                                </div>
-                            </div>
-                            </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-                        <div class="card p-3" style="width: 18rem;">
-                            <div class="d-flex justify-content-center py-5">
-                                <img src="assets/img/cisco-img.png" class="card-img-top cisco-img" alt="cisco-img">
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title text-center">Python Essentials 2</h5>
-                                <br>
-                                <p class="card-text text-center">Cisco Networking Academy</p>
-                                <p class="card-text text-center">Janvier 2025</p>
-                                <img src="assets/img/python-essentials-2.png" class="card-img-top mb-3" alt="ccna">
-                                <div class="d-flex justify-content-center">
-                                    <a href="assets/certificats/python2.pdf" class="btn btn-primary" target="_blank">
-                                    <i class="fas fa-file-pdf"></i>
-                                    Voir le certificat
-                                </a>
-                                </div>
-                            </div>
-                            </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-                        <div class="card p-3 me-0" style="width: 18rem;">
-                            <div class="d-flex justify-content-center py-5">
-                                <img src="assets/img/cisco-img.png" class="card-img-top cisco-img" alt="cisco-img">
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title text-center">Python Essentials 1</h5>
-                                <br>
-                                <p class="card-text text-center">Cisco Networking Academy</p>
-                                <p class="card-text text-center">Décembre  2024</p>
-                                <img src="assets/img/python-essentials-1.1.png" class="card-img-top mb-3" alt="ccna">
-                                <div class="d-flex justify-content-center">
-                                    <a href="assets/certificats/Python1.pdf" class="btn btn-primary" target="_blank">
-                                    <i class="fas fa-file-pdf"></i>
-                                    Voir le certificat
-                                </a>
-                                </div>
-                            </div>
-                            </div>
-                    </div>
+                    <div class="col-12 col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h3 class="py-4 text-center"><i class="fa-brands fa-java text-danger"></i> Java</h3><p class="text-center">Spring Boot · Spring Security · REST APIs · Spring Data JPA</p></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h3 class="py-4 text-center">Distributed Systems</h3><p class="text-center">Microservices · Spring Cloud · Eureka · OpenFeign · Resilience4J</p></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h3 class="py-4 text-center"><i class="fab fa-angular text-danger"></i> Frontend</h3><p class="text-center">Angular · TypeScript · JavaScript · HTML · CSS · Bootstrap</p></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-3"><div class="card h-100"><div class="card-body"><h3 class="py-4 text-center">Data &amp; AI</h3><p class="text-center">PostgreSQL · MySQL · Spring AI · OCR · RAG · Machine Learning</p></div></div></div>
                 </div>
-                <div class="row g-2 mb-5">
-                    <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-                        <div class="card p-3" style="width: 18rem;">
-                            <div class="d-flex justify-content-center py-5">
-                                <img src="assets/img/openclassrooms-seeklogo.svg" class="card-img-top cisco-img" alt="cisco-img">
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title text-center">Creez des sites Web responsives avec Bootstrap 5</h5>
-                                <p class="card-text text-center">OPENCLASSROOMS</p>
-                                <p class="card-text text-center">Mars 2025</p>
-                                <img src="assets/img/icons8-bootstrap-256.svg" class="card-img-top mb-3" alt="ccna">
-                                <div class="d-flex justify-content-center">
-                                    <a href="assets/certificats/bootstrap.pdf" class="btn btn-primary" target="_blank">
-                                    <i class="fas fa-file-pdf"></i>
-                                    Voir le certificat
-                                </a>
-                            </div>
-                        </div>
-                    </div> 
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-                        <div class="card p-3" style="width: 18rem;">
-                            <div class="d-flex justify-content-center py-5">
-                                <img src="assets/img/coursera.svg" class="card-img-top cisco-img" alt="cisco-img">
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title text-center">React Basics</h5>
-                                <p class="card-text text-center">Meta</p>
-                                <p class="card-text text-center">Février 2025</p>
-                                <br><br>
-                                <img src="assets/img/react.svg" class="card-img-top mb-3" alt="ccna">
-                                <div class="d-flex justify-content-center">
-                                    <a href="assets/certificats/ReactBasics.pdf" class="btn btn-primary" target="_blank">
-                                    <i class="fas fa-file-pdf"></i>
-                                    Voir le certificat
-                                </a>
-                            </div>
-                        </div>
-                </div> 
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
-                        <div class="card p-3" style="width: 18rem;">
-                            <div class="d-flex justify-content-center py-5">
-                                <img src="assets/img/coursera.svg" class="card-img-top cisco-img" alt="cisco-img">
-                            </div>
-                            <div class="card-body">
-                                <h5 class="card-title text-center">Advanced React </h5>
-                                <p class="card-text text-center">Meta</p>
-                                <p class="card-text text-center">Mars 2025</p>
-                                <br><br>
-                                <img src="assets/img/react.svg" class="card-img-top mb-3" alt="ccna">
-                                <div class="d-flex justify-content-center">
-                                    <a href="assets/certificats/ReactAdvanced.pdf" class="btn btn-primary" target="_blank">
-                                    <i class="fas fa-file-pdf"></i>
-                                    Voir le certificat
-                                </a>
-                            </div>
-                        </div>
-                </div>    
-                </div>
+                <h5 class="mb-4">Tools &amp; practices</h5>
+                <div class="row g-2">
+                    <div class="col-12 col-md-4"><div class="card"><div class="card-body text-center"><h3 class="py-3">DevOps &amp; Quality</h3><p>Docker · Kubernetes · Jenkins · Git · Maven · JUnit · Scrum</p></div></div></div>
+                    <div class="col-12 col-md-4"><div class="card"><div class="card-body text-center"><h3 class="py-3">Architecture</h3><p>Microservices · CQRS · Event Sourcing</p></div></div></div>
+                    <div class="col-12 col-md-4"><div class="card"><div class="card-body text-center"><h3 class="py-3">Languages</h3><p>French · English</p></div></div></div>
                 </div>
             </div>
         </section>
         <section id="projets" class="mt-5 py-5 animate-on-scroll slide-bottom">
-            <h1 class="fw-bold text-center display-6 py-5 mb-3">Projets</h1>
-            <div class="row row g-2 mb-5">
-                <div class="col-12 col-md-6 d-flex justify-content-center">
-                    <div class="card" style="width: 18rem;">
-                    <div class="card-body">
-                        <h5 class="card-title text-info">Développement d'une application web pour la digitalisation des services pharmaceutiques</h5>
-                        <p class="card-text text-info">2025-En cours</p>
-                        <p class="card-text">ENSET Mohammédia</p>
-                        <p class="card-text">
-                            Création d'une plateforme permettant  et , visant à moderniser le secteur pharmaceutique au Maroc et améliorer l'expérience client.
-                        </p>
-                        <p class="card-text">
-                            <i class="fa-solid fa-chevron-right text-info"></i>
-                            La consultation des médicaments
-                        </p>
-                        </p>
-                        <p class="card-text">
-                            <i class="fa-solid fa-chevron-right text-info"></i>
-                            la géolocalisation des pharmacies
-                        </p>
-                        <p class="card-text">
-                            <i class="fa-solid fa-chevron-right text-info"></i>
-                            la gestion des stocks
-                        </p>
-                        <p>
-                            <span class="text-bg-info p-2 text-light rounded-1">HTML</span>
-                            <span class="text-bg-info p-2 text-light rounded-1">CSS</span>
-                            <span class="text-bg-info p-2 text-light rounded-1">JavaScript</span>
-                        </p>
-                        <p>
-                            <span class="text-bg-info p-2 text-light rounded-1">Laravel(PHP)</span>
-                            <span class="text-bg-info p-2 text-light rounded-1">Google MapsAPI<span>
-                        </p>
-                    </div>
-                    </div>
-                </div>
-                <div class="col-12 col-md-6 d-flex justify-content-center">
-                    <div class="card" style="width: 18rem;">
-                    <div class="card-body">
-                        <h5 class="card-title text-info">Les Bonnes pièces</h5>
-                        <p class="card-text text-info"> Mars 2025</p>
-                        <p class="card-text">OPENCLASSROOMS</p>
-                        <p class="card-text">
-                            Développement d'une application web de gestion de pièces détachées automobiles qui, en manipulant le DOM et en utilisant JSON pour structurer les données offre les fonctionnalités:
-                        </p>
-                        <p class="card-text">
-                            <i class="fa-solid fa-chevron-right text-info"></i>
-                            la consultation de produits
-                        </p>
-                        </p>
-                        <p class="card-text">
-                            <i class="fa-solid fa-chevron-right text-info"></i>
-                           l'ajout d'avis
-                        </p>
-                        <p class="card-text">
-                            <i class="fa-solid fa-chevron-right text-info"></i>
-                            l'affichage de graphiques interactifs
-                        </p>
-                        <p>
-                            <span class="text-bg-info p-2 text-light rounded-1">HTML</span>
-                            <span class="text-bg-info p-2 text-light rounded-1">CSS</span>
-                            <span class="text-bg-info p-2 text-light rounded-1">JavaScript</span>
-                        </p>
-                        <p>
-                            <span class="text-bg-info p-2 text-light rounded-1">JSON</span>
-                            <span class="text-bg-info p-2 text-light rounded-1">localStorage</span>
-                            <span class="text-bg-info p-2 text-light rounded-1">Chart.js</span>    
-                        </p>
-                        <div class="d-flex justify-content-center">
-                            <a href="https://github.com/Lyrach2004/Les-bonnes-pi-ces.git" class="btn  bg-secondary-subtle" target="_blank">
-                                <i class="fa-brands fa-github"></i>
-                                Voir sur GitHub</a>
-                        </div>
-                    </div>
-                    </div>
-                </div>
-            </div> 
+            <h1 class="fw-bold text-center display-6 py-5 mb-3">Selected Projects &amp; Experience</h1>
+            <div class="container"><div class="row g-3">
+                <div class="col-12 col-md-6"><div class="card h-100"><div class="card-body">
+                    <h5 class="card-title text-info">Smart Accounting Automation</h5><p class="text-info">Internship · Data 24 · 2026</p>
+                    <p>Contributed to a SaaS accounting workflow that extracts invoice data with Mindee OCR and uses Spring AI with RAG to suggest accounting entries for accountants to review.</p>
+                    <p><span class="badge text-bg-info">Spring Boot</span> <span class="badge text-bg-info">Spring AI</span> <span class="badge text-bg-info">PostgreSQL</span> <span class="badge text-bg-info">OCR</span></p>
+                    <span class="small text-secondary">Selected contributions from my internship</span>
+                </div></div></div>
+                <div class="col-12 col-md-6"><div class="card h-100"><div class="card-body">
+                    <h5 class="card-title text-info">E-Bank Microservices</h5><p class="text-info">Distributed banking platform · 2026</p>
+                    <p>A distributed banking system built with Spring Cloud, resilient services, and an AI assistant that can call banking operations through MCP.</p>
+                    <p><span class="badge text-bg-info">Java</span> <span class="badge text-bg-info">Spring Cloud</span> <span class="badge text-bg-info">Spring AI</span> <span class="badge text-bg-info">Angular</span></p>
+                    <a href="https://github.com/charly-zoungrana/ebank-microservices-project" class="btn bg-secondary-subtle" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div></div></div>
+                <div class="col-12 col-md-6"><div class="card h-100"><div class="card-body">
+                    <h5 class="card-title text-info">Sheep Price Prediction</h5><p class="text-info">Machine learning data app · 2025</p>
+                    <p>An interactive Streamlit app to explore a sheep catalogue and estimate prices in Morocco using a multiple linear regression model.</p>
+                    <p><span class="badge text-bg-info">Python</span> <span class="badge text-bg-info">Streamlit</span> <span class="badge text-bg-info">scikit-learn</span> <span class="badge text-bg-info">Pandas</span></p>
+                    <a href="https://github.com/charly-zoungrana/Sheep-Price-Prediction-App" class="btn bg-secondary-subtle" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div></div></div>
+                <div class="col-12 col-md-6"><div class="card h-100"><div class="card-body">
+                    <h5 class="card-title text-info">JavaFX Chatbot Assistant</h5><p class="text-info">AI desktop application · Java</p>
+                    <p>A Gemini-powered desktop chatbot with multiple conversations, saved chat history, and a JavaFX interface.</p>
+                    <p><span class="badge text-bg-info">Java</span> <span class="badge text-bg-info">JavaFX</span> <span class="badge text-bg-info">Gemini API</span> <span class="badge text-bg-info">Maven</span></p>
+                    <a href="https://github.com/charly-zoungrana/chatbot-JavaFX" class="btn bg-secondary-subtle" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div></div></div>
+                <div class="col-12 col-md-6"><div class="card h-100"><div class="card-body">
+                    <h5 class="card-title text-info">CharlyBaba E-Commerce</h5><p class="text-info">Online store · PHP &amp; MySQL</p>
+                    <p>A responsive e-commerce website with user accounts, product browsing, a shopping cart, profiles, and order checkout.</p>
+                    <p><span class="badge text-bg-info">PHP</span> <span class="badge text-bg-info">MySQL</span> <span class="badge text-bg-info">HTML</span> <span class="badge text-bg-info">CSS</span></p>
+                    <a href="https://github.com/charly-zoungrana/CharlyBaba-E-COM" class="btn bg-secondary-subtle" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> View on GitHub</a>
+                </div></div></div>
+            </div></div>
         </section>
-        <section id="parcours" class="mt-5 py-5 animate-on-scroll slide-up" >
-            <h1 class="fw-bold text-center display-6 py-5 mb-3">Parcours scolaire</h1>
-            <div class="design-section">
-                <div class="timeline">
-                    <div class="timeline-empty"></div>
-                     <div class="timeline-middle">
-                   <div class="timeline-circle"></div>
-               </div>
-               <div class="timeline-component timeline-content animate-on-scroll slide-right">
-                    <h3 class="text-dark fw-bold">ENSET Mohammédia</h3>
-                    <p class="text-dark">Ingénierie Logicielle et Systèmes Informatiques Distribués</p>
-                    <p class="text-info">2024-2027</p>
-                    <p class="text-dark"><i class="fa-solid fa-location-dot text-info"></i>
-                        Mohammédia, Maroc
-                    </p>
-                </div>
-                <div class="timeline-component timeline-content animate-on-scroll slide-left">
-                         <h3 class="text-dark fw-bold">Université Chouaib Doukkali El Jadida</h3>
-                         <p class="text-dark">Diplôme d'études universitaires générales (DEUG), Mathématiques et informatique</p>
-                         <p class="text-info">Septembre 2022 - Juillet 2024</p>
-                          <p class="text-dark"><i class="fa-solid fa-location-dot text-info"></i>
-                        El Jadida, Maroc
-                    </p>
-                </div>
-                <div class="timeline-middle">
-                    <div class="timeline-circle"></div>
-                </div>
-                <div class="timeline-empty">
-                </div>
-                <div class="timeline-empty">
-                </div>
-
-                <div class="timeline-middle">
-                    <div class="timeline-circle"></div>
-                </div>
-                <div class=" timeline-component timeline-content animate-on-scroll slide-right">
-                    <h3 class="text-dark fw-bold">Collège Saint Jean Baptiste de la Salle</h3>
-                    <p class="text-dark">Baccalauréat scientifique (série D)</p>
-                    <p class="text-info">Juillet 2022</p>
-                    <p class="text-dark"><i class="fa-solid fa-location-dot text-info"></i>
-                        Ouagadougou, Burkina Faso
-                    </p>
+        <section id="certificats" class="mt-5 py-5 animate-on-scroll slide-up">
+            <h1 class="fw-bold text-center display-6 py-5 mb-3">Certificates</h1>
+            <div class="container">
+                <p class="text-center mb-4">Browse an individual certificate or download the complete collection.</p>
+                <div class="d-flex justify-content-center mb-5"><a href="assets/certificats/All_Certificates_Charly_Zoungrana.zip" class="btn btn-outline-primary" download><i class="fas fa-file-archive"></i> Download all certificates</a></div>
+                <div class="row g-3">
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Getting Started with Angular</h5><p>OpenClassrooms · June 2025</p><a href="assets/certificats/Angular_Introduction.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Build on Your Angular Knowledge</h5><p>OpenClassrooms · July 2025</p><a href="assets/certificats/Angular_Advanced.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Full Stack: Angular &amp; Java Spring Boot E-Commerce</h5><p>Udemy · February 2026</p><a href="assets/certificats/Full_Stack_Angular_Spring_Boot_Ecommerce.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>AI Foundations: An Introduction to AI</h5><p>OpenClassrooms · July 2023</p><a href="assets/certificats/AI_Foundations.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Linux Essentials</h5><p>Cisco Networking Academy · May 2025</p><a href="assets/certificats/Linux_Essentials.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Linux Unhatched</h5><p>Cisco Networking Academy · May 2025</p><a href="assets/certificats/Linux_Unhatched.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Introduction to Machine Learning</h5><p>OpenClassrooms · November 2025</p><a href="assets/certificats/Machine_Learning_Introduction.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Build a Java Application with Spring Boot</h5><p>OpenClassrooms · July 2025</p><a href="assets/certificats/Spring_Boot_Java_Application.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Spring Data for Database Access</h5><p>OpenClassrooms · July 2025</p><a href="assets/certificats/Spring_Data_JPA.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
+                    <div class="col-12 col-md-6 col-lg-4"><div class="card h-100 p-3"><div class="card-body text-center"><h5>Secure a Web Application with Spring Security</h5><p>OpenClassrooms · July 2025</p><a href="assets/certificats/Spring_Security.pdf" class="btn btn-primary" target="_blank" rel="noopener">View certificate</a></div></div></div>
                 </div>
             </div>
-            </div>
+        </section>
+        <section id="parcours" class="mt-5 py-5 animate-on-scroll slide-up">
+            <h1 class="fw-bold text-center display-6 py-5 mb-3">Education</h1>
+            <div class="design-section"><div class="timeline">
+                <div class="timeline-empty"></div><div class="timeline-middle"><div class="timeline-circle"></div></div>
+                <div class="timeline-component timeline-content animate-on-scroll slide-right"><h3 class="text-dark fw-bold">ENSET Mohammedia</h3><p class="text-dark">Engineering Degree in Software Engineering and Distributed Computer Systems</p><p class="text-info">2024–2027</p><p class="text-dark"><i class="fa-solid fa-location-dot text-info"></i> Mohammedia, Morocco</p></div>
+                <div class="timeline-component timeline-content animate-on-scroll slide-left"><h3 class="text-dark fw-bold">Chouaib Doukkali University</h3><p class="text-dark">DEUG in Mathematics and Computer Science</p><p class="text-info">September 2022 – July 2024</p><p class="text-dark"><i class="fa-solid fa-location-dot text-info"></i> El Jadida, Morocco</p></div>
+                <div class="timeline-middle"><div class="timeline-circle"></div></div><div class="timeline-empty"></div>
+                <div class="timeline-empty"></div><div class="timeline-middle"><div class="timeline-circle"></div></div>
+                <div class="timeline-component timeline-content animate-on-scroll slide-right"><h3 class="text-dark fw-bold">Collège Saint Jean Baptiste de la Salle</h3><p class="text-dark">Scientific Baccalaureate (Series D)</p><p class="text-info">July 2022</p><p class="text-dark"><i class="fa-solid fa-location-dot text-info"></i> Ouagadougou, Burkina Faso</p></div>
+            </div></div>
         </section>
         <section id="contact" class="py-5 mt-5">
             <h1 class="fw-bold text-center display-6 py-5 mb-3">Contact</h1>
-            <div class="row d-flex justify-content-center">
-                 <div class="col-12 col-md-6 bg-white p-5 rounded-4">
-                <form method="POST" id="my-form" action="https://formspree.io/f/xanezogv">
-                <div class="mb-3">
-                    <label for="name" class="form-label text-dark">Nom</label>
-                    <input type="text" class="form-control form-control-lg bg-light" id="name" name="nom">
+            <div class="container row d-flex justify-content-center mx-auto">
+                <div class="col-12 col-md-8 col-lg-6 bg-white p-5 rounded-4">
+                    <p class="text-center">For internship opportunities, collaborations, or a friendly hello, send me a message.</p>
+                    <form method="POST" id="my-form" action="https://formspree.io/f/xanezogv">
+                        <div class="mb-3"><label for="name" class="form-label text-dark">Name</label><input type="text" class="form-control form-control-lg bg-light" id="name" name="name" required></div>
+                        <div class="mb-3"><label for="email" class="form-label text-dark">Email</label><input type="email" class="form-control form-control-lg bg-light" id="email" name="email" required></div>
+                        <div class="mb-3"><label for="sujet" class="form-label text-dark">Subject</label><input type="text" class="form-control form-control-lg bg-light" id="sujet" name="subject" required></div>
+                        <div class="mb-3"><label for="message" class="form-label text-dark">Message</label><textarea name="message" id="message" class="form-control bg-light" rows="4" required></textarea></div>
+                        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+                        <button type="submit" id="submit" class="btn btn-outline-primary"><i class="fa-solid fa-paper-plane"></i> Send message</button>
+                        <p id="my-form-status" role="status" aria-live="polite"></p>
+                    </form>
+                    <p class="text-center mt-3"><a href="mailto:charlyzoungrana2004@gmail.com">charlyzoungrana2004@gmail.com</a></p>
                 </div>
-                <div class="mb-3">
-                    <label for="email" class="form-label text-dark">Email</label>
-                    <input type="email" class="form-control form-control-lg bg-light" id="email" name="email">
-                </div>
-                <div class="mb-3">
-                    <label for="sujet" class="form-label text-dark">Sujet</label>
-                    <input type="text" class="form-control form-control-lg bg-light" id="sujet" name="sujet">
-                </div>
-                <div class="mb-3">
-                    <label for="message" class="form-label text-dark">Message</label>
-                   <textarea name="message" id="message" class="form-control bg-light" rows="4"></textarea>
-                </div>
-                <input type="text" name="_gotcha" style="display:none">
-                <button type="submit" id="submit" class="btn btn-outline-primary">
-                    <i class="fa-solid fa-paper-plane"></i>
-                    Envoyer
-                </button>
-                <p id="my-form-status" role="alert"></p>
-            </form>
-            </div>
             </div>
         </section>
     </main>
     <footer class="bg-white py-3">
-        <div class="d-flex justify-content-center">
-             <a href="https://github.com/Lyrach2004" class="text-decoration-none" target="_blank">
-            <img src="assets/img/icons8-github-50.svg" alt="github">
-            </a>
-            <a href="https://www.linkedin.com/in/charly-zoungrana-7b4003264" class="text-decoration-none" target="_blank">
-                <img src="assets/img/icons8-linkedin-48.svg" alt="github">
-            </a>
+        <div class="d-flex justify-content-center gap-3">
+            <a href="https://github.com/charly-zoungrana" class="text-decoration-none" target="_blank" rel="noopener"><img src="assets/img/icons8-github-50.svg" alt="GitHub"></a>
+            <a href="https://www.linkedin.com/in/charly-zoungrana-7b4003264/" class="text-decoration-none" target="_blank" rel="noopener"><img src="assets/img/icons8-linkedin-48.svg" alt="LinkedIn"></a>
         </div>
-        <p class="text-center">© 2025 Portfolio Pro. Tous droits réservés.</p>
+        <p class="text-center mt-2">© 2026 Charly Zoungrana. All rights reserved.</p>
     </footer>
     <script src="JavaScript/portfolio.js"></script>
 </body>
